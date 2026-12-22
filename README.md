@@ -2,7 +2,7 @@
 
 A rule-based outfit recommender built with Python. Pick one or two pieces from a digital wardrobe and get up to three styled looks, ranked by how well the pieces work together.
 
-**Live demo:** https://linnazach.github.io/outfit-studio/
+**Live demo:** https://linnazach.github.io/Outfit-Studio/
 **Portfolio:** https://linnazach.github.io/projects.html
 
 Part of my Computer Science × Fashion Tech portfolio.
