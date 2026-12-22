@@ -43,7 +43,7 @@ Then open http://localhost:8000.
 ## Project structure
 
 ```
-wardrobe.html     page structure
+index.html     page structure
 wardrobe.css   styling
 wardrobe.py    wardrobe data, scoring rules, recommendations, UI wiring
 wardrobe/      product images (PNG with transparent background)
