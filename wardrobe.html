@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Outfit Studio | Linna Zacharaki</title>
+  <link rel="stylesheet" href="wardrobe.css">
+  <script type="module" src="https://pyscript.net/releases/2026.7.1/core.js"></script>
+</head>
+<body>
+  <header class="mast">
+    <a href="index.html">Linna Zacharaki</a>
+    <a href="projects.html">Back to projects</a>
+  </header>
+  <main>
+    <h1>Outfit Studio</h1>
+    <p>Pick your pieces and discover which ones work best together.</p>
+    <div id="wardrobe"></div>
+    <button type="button" id="suggest" disabled>Suggest outfits</button>
+    <p id="message">Loading your wardrobe...</p>
+    <div id="results"></div>
+  </main>
+  <script type="py" src="wardrobe.py"></script>
+</body>
+</html>
